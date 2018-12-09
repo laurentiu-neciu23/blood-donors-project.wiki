@@ -58,29 +58,29 @@
 ### Names
 
 ### Local variable names
-'''
+```
 lowerCamelCase
-'''
+```
 
 ### Parameter names
-'''
+```
 lowerCamelCase
-'''
+```
 
 ### Packagenames
-'''
+```
 lowerCamelCase
-'''
+```
 
 ### Class names
-'''
+```
 UpperCamelCase
-'''
+```
 
 ### Method names
-'''
+```
 lowerCamelCase
-'''
+```
 
 ## Conventions
 
@@ -102,39 +102,38 @@ Blank lines at the start or end of a function body are not allowed.
 
 Use trailing commas:
 
-'''
+```
 const values = [
   'first value',
   'second value',
 ];
-'''
+```
 
 Do not use the variadic Array constructor, write:
-'''
+```
 const a1 = [x1, x2, x3];
 const a2 = [x1, x2];
 const a3 = [x1];
 const a4 = [];
-'''
+```
 
 ###JSDoc
 
 General form:
-'''
+```
 /**
  * Multiple lines of JSDoc text are written here,
  * wrapped normally.
  * @param {number} arg A number to do something to.
  */
 function doSomething(arg) { … }
-'''
+```
 or
 
-'''
+```
 /** @const @private {!Foo} A short bit of JSDoc. */
 this.foo_ = foo;
-'''
-
+```
 
 If a single-line comment overflows into multiple lines, it must use the multi-line style with /** and */ on their own lines.
 
