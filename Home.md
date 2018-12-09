@@ -88,7 +88,7 @@ lowerCamelCase
 One statement per line.
 Every statement must be terminated with a semicolon.
 
-### Language features
+### Variable declarations
 Declare all local variables with either const or let.
 One variable per declaration.
 
@@ -98,7 +98,7 @@ Tab (set as 2 spaces) indentation.
 A single blank line appears between consecutive methods in a class or object literal.
 Blank lines at the start or end of a function body are not allowed.
 
-### Array literals
+### Arrays
 
 Use trailing commas:
 
@@ -136,6 +136,86 @@ this.foo_ = foo;
 ```
 
 If a single-line comment overflows into multiple lines, it must use the multi-line style with /** and */ on their own lines.
+
+## Java
+
+### Names
+
+### Local variable names
+```
+lowerCamelCase
+```
+
+### Parameter names
+```
+lowerCamelCase
+```
+
+### Packagenames
+```
+com.example.deepspace
+```
+
+### Class names
+```
+UpperCamelCase
+```
+
+### Method names
+```
+lowerCamelCase
+```
+
+## Conventions
+
+### Statements
+One statement per line.
+Column limit: 100 characters.
+
+### Variable declarations
+One variable per declaration.
+
+### Whitespaces
+Tab (set as 2 spaces) indentation.
+
+A single blank line appears between consecutive members or initializers of a class: fields, constructors, methods, nested classes, static initializers, and instance initializers.
+Multiple consecutive blank lines are permitted, but never required (or encouraged).
+
+### Arrays
+
+Array initializers: can be "block-like":
+
+```
+new int[] {           new int[] {
+  0, 1, 2, 3            0,
+}                       1,
+                        2,
+new int[] {             3,
+  0, 1,               }
+  2, 3
+}                     new int[]
+                          {0, 1, 2, 3}
+```
+
+Do not use C-style array declarations:
+The square brackets form a part of the type, not the variable
+```
+String[] args
+```
+
+### Comments
+
+Block comment style:
+```
+/*
+ * This is          // And so           /* Or you can
+ * okay.            // is this.          * even do this. */
+ */
+```
+
+## Resources
+[JavaScript](https://google.github.io/styleguide/jsguide.html#naming)
+[Java](https://google.github.io/styleguide/javaguide.html)
 
 
 
