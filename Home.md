@@ -84,15 +84,15 @@ lowerCamelCase
 
 ## Conventions
 
-###Statements
+### Statements
 One statement per line.
 Every statement must be terminated with a semicolon.
 
-###Language features
+### Language features
 Declare all local variables with either const or let.
 One variable per declaration.
 
-###Whitespaces
+### Whitespaces
 Tab (set as 2 spaces) indentation.
 
 A single blank line appears between consecutive methods in a class or object literal.
@@ -117,7 +117,7 @@ const a3 = [x1];
 const a4 = [];
 ```
 
-###JSDoc
+### JSDoc
 
 General form:
 ```
